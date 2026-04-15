@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        
+        <h1>Capoeira: A Arte Marcial Brasileira que Conquista o Mundo</h1>
+        <p>História, Cultura e o Explosivo Crescimento Global</p>
+        
+    </header>
+    <nav>
+    <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">História</a></li>
+        <li><a href="#">Modalidades</a></li>
+        <li><a href="#">Galeria</a></li>
+        <li><a href="#">Contato</a></li>
+    </ul>
+</nav>
+
+    <section>
+        <div class="image">
+        <img src="https://imgs.search.brave.com/ocPagaELySveZFRquTzX1Hbzi05S3M3zLlAvo-b94BY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMubXVuZG9lZHVj/YWNhby51b2wuY29t/LmJyL211bmRvZWR1/Y2FjYW8vMjAyMy8w/Mi9ob21lbnMtbHV0/YW5kby1jYXBvZWly/YS1lbS1zYWx2YWRv/ci1uYS1iYWhpYS5q/cGc" alt="foto">
+        </div>
+    </section>
+
+    <section> 
+        <H2>O que e Capoira?</H2>
+        <p>A capoeira é uma manifestação cultural afro-brasileira que combina dança, música, acrobacias e luta. Criada por escravizados africanos no Brasil colonial como forma de resistência cultural, ela mistura elementos das tradições bantu e iorubá com influências indígenas e portuguesas.</p>
+        <p>Hoje, é reconhecida pela UNESCO como <strong>Patrimônio Cultural Imaterial da Humanidade</strong> (2014).</p>
+    </section>
+
+    <section>
+        <h2>Roda de Capoeira Tradicional</h2>
+        <video controls width="100%">
+            <source src="video/video1.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <section>
+        <h2>Crescimento no Brasil e Mundo</h2>
+        <div class="estatistica">
+            <img src="" alt="">
+            <h3>+250%</h3>
+            <p></p>
+        </div>
+
+        <div class="estatistica">
+            <img src="" alt="">
+            <h3>180+ Países</h3>
+            <p></p>
+        </div>
+
+        <div class="estatistica">
+            <img src="" alt="">
+            <h3>50.000+</h3>
+            <p></p>
+        </div>
+
+        <div class="estatistica">
+            <img src="" alt="">
+            <h3>$100M+</h3>
+            <p></p>
+        </div>
+    </section>
+
+    <section>
+    <h2>Estatísticas e Tendências</h2>
+        <ul>
+            <li><strong>Brasil:</strong> Bahia lidera com 40% dos praticantes. São Paulo e Rio têm as maiores academias urbanas.</li>
+            <li><strong>Europa:</strong> França (12.000 praticantes), Portugal e Inglaterra são os maiores mercados.</li>
+            <li><strong>EUA:</strong> Crescimento de 300% desde 2010, especialmente na Califórnia e Nova York.</li>
+            <li><strong>Ásia:</strong> Japão e China têm comunidades crescentes.</li>
+            <li><strong>Eventos:</strong> 500+ eventos internacionais anuais (Batizados, Roda de Mestres).</li>
+        </ul>
+    </section>
+
+
+        <section>
+        <h2>knjbkjbn</h2>
+        <video controls width="100%">
+            <source src="video/video2.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <section>
+        <h2>Por que a Capoeira está crescendo tanto?</h2>
+        <ul>
+            <li><strong>Cultura Pop:</strong> Filmes, jogos (Street Fighter), redes sociais (TikTok, Instagram)</li>
+            <li><strong>Benefícios Físicos:</strong> Melhora flexibilidade, coordenação, força e cardio</li>
+            <li><strong>Turismo:</strong> Bahia recebe 1M+ turistas/ano para experiências de capoeira</li>
+            <li><strong>Escolas Internacionais:</strong> 5.000+ academias pelo mundo</li>
+            <li><strong>Música e Shows:</strong> Berimbau, pandeiro e canto atraem públicos diversos</li>
+        </ul>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2024 Capoeira Global. Feito com ❤️ pela comunidade capoeirista mundial.</p>
+    <p><strong>Angola e Regional: Duas almas, uma roda! 🪘</strong></p>
+</footer>
+</body>
+</html>
